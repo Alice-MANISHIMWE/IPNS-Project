@@ -224,7 +224,7 @@ export default function InsurancePartnerSelector({
             items={filteredSchemes}
           />
           <Section
-            title="Private insurers"
+            title="Private insurance"
             subtitle="Licensed commercial health and general insurers operating in Rwanda"
             icon={Building2}
             items={filteredCommercial}

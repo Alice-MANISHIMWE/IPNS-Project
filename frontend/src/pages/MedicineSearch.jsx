@@ -345,6 +345,8 @@ const MedicineSearch = () => {
                         <span className="ml-1 rounded bg-slate-100 px-1.5 py-0.5 text-[10px] font-medium text-slate-600">
                           {medicine.category_name}
                         </span>
+
+                        
                       )}
                     </div>
                   </button>
@@ -434,10 +436,7 @@ const MedicineSearch = () => {
                           </div>
                           {stock.price != null && stock.price !== '' && (
                             <div>
-                              <p className="text-gray-600 text-xs font-medium">Indicative price</p>
-                              <p className="text-gray-900 font-bold text-lg">
-                                {Number(stock.price).toLocaleString()} RWF
-                              </p>
+                              
                             </div>
                           )}
                         </div>

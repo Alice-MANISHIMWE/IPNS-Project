@@ -198,10 +198,10 @@ const Landing = () => {
       {/* For Pharmacies Section */}
       <section id="for-pharmacies" className="py-20 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-white text-center mb-16">For Pharmacy Managers</h2>
+          <h2 className="text-4xl font-bold text-emerald-600 text-center mb-16">For Pharmacy Managers</h2>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h3 className="text-2xl font-bold text-white mb-6">Benefits of Joining IPNS</h3>
+              <h3 className="text-2xl font-bold text-black mb-6">Benefits of Joining IPNS</h3>
               <ul className="space-y-4">
                 <li className="flex gap-3 items-start">
                   <CheckCircle size={24} className="text-emerald-600 flex-shrink-0" />
